@@ -1,0 +1,6 @@
+Android Fonts — Cain
+
+English: Android-inspired fonts for Terraria. Roboto, CJK fonts and color emoji. Client-side only.
+简体中文：安卓风格字体，支持中日韩文字和彩色表情。仅客户端生效。
+日本語：Android風のフォント。中日韓の文字とカラー絵文字に対応。クライアント専用。
+한국어: Android 스타일 글꼴. 중국어·일본어·한국어와 컬러 이모지를 지원합니다. 클라이언트 전용.

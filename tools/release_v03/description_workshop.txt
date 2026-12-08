@@ -1,0 +1,26 @@
+[h1]Android Fonts[/h1]
+Android-inspired typography for Terraria.
+
+[h2]English[/h2]
+Replaces the main UI text font with Roboto and CJK fonts, with Noto Color Emoji support. Supports English, Simplified and Traditional Chinese, Japanese and Korean. Client-side only; no extra font installation required. No gameplay or save-format changes.
+
+[h2]简体中文[/h2]
+将游戏主要界面字体替换为安卓风格字体，采用 Roboto、思源黑体及 Noto Sans CJK，并支持 Noto Color Emoji 彩色表情。支持英文、简繁中文、日文和韩文。仅客户端生效，无需额外安装字体，不改变游戏机制或存档格式。
+
+[h2]日本語[/h2]
+ゲームの主要なUIフォントをAndroid風に変更します。Roboto、CJKフォント、Noto Color Emojiを使用し、英語、中国語（簡体字・繁体字）、日本語、韓国語に対応します。クライアント専用で、追加のフォントのインストールは不要です。ゲームシステムやセーブ形式は変更しません。
+
+[h2]한국어[/h2]
+게임의 주요 UI 글꼴을 Android 스타일로 변경합니다. Roboto, CJK 글꼴, Noto Color Emoji를 사용하며 영어, 중국어(간체·번체), 일본어, 한국어를 지원합니다. 클라이언트 전용으로 별도의 글꼴 설치가 필요 없으며 게임 시스템이나 저장 형식을 변경하지 않습니다.
+
+[h2]Compatibility / 兼容性 / 互換性 / 호환성[/h2]
+Tested on Ubuntu 26.04, Terraria 1.4.4.9. Windows and macOS not yet verified. Main UI font only; not all emoji sequences or regional Han glyph forms are supported. Other font mods may conflict.
+已在 Ubuntu 26.04、Terraria 1.4.4.9 上测试；Windows/macOS 尚未验证。仅替换主要 UI 字体，部分组合表情及地区汉字字形存在限制，可能与其他字体模组冲突。
+Ubuntu 26.04、Terraria 1.4.4.9で動作確認済み。Windows/macOSは未検証です。一部の絵文字や地域別の漢字字形には制限があります。他のフォントMODと競合する可能性があります。
+Ubuntu 26.04, Terraria 1.4.4.9에서 테스트했습니다. Windows/macOS는 아직 검증하지 않았습니다. 일부 이모지 조합과 지역별 한자 자형에 제한이 있으며 다른 글꼴 모드와 충돌할 수 있습니다.
+
+[h2]Font credits[/h2]
+[url=https://github.com/googlefonts/roboto-3-classic]Roboto[/url] | [url=https://github.com/adobe-fonts/source-han-sans]Source Han Sans[/url] | [url=https://github.com/notofonts/noto-cjk]Noto Sans CJK[/url] | [url=https://github.com/googlefonts/noto-emoji]Noto Color Emoji[/url]
+See the included third-party font notices and licenses. Not affiliated with Google or Adobe.
+
+Author: Cain

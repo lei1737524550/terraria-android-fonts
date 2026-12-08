@@ -1,0 +1,5 @@
+displayName = Android Fonts
+author = Cain
+version = 0.3
+side = Client
+homepage = https://github.com/lei1737524550/terraria-android-fonts

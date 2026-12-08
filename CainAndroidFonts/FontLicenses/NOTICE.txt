@@ -1,0 +1,45 @@
+ANDROID FONTS — THIRD-PARTY FONT NOTICES
+
+The packaged XNB contains rasterized and combined glyphs, not original font binaries.
+OFL-derived font resources are distributed under SIL Open Font License 1.1;
+Apache-derived font resources, if present, retain Apache 2.0 terms.
+The converted resource is named Mouse_Text, not an original or reserved font name.
+Font credits refer to the upstream typefaces; no affiliation or endorsement is implied.
+Changes: selected Unicode coverage, rasterization, atlas packing, glyph metrics, and emoji mapping.
+Full license texts accompany this notice.
+
+Roboto
+Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)
+Version 3.015; 2026
+License: OFL-1.1
+Source: https://github.com/googlefonts/roboto-3-classic
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org
+
+Source Han Sans SC
+© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Version 2.005;addfeatures 5.0.0b21
+License: OFL-1.1
+Source: https://github.com/adobe-fonts/source-han-sans
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.
+
+Noto Sans CJK JP
+© 2014-2021 Adobe (http://www.adobe.com/).
+Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603
+License: OFL-1.1
+Source: https://github.com/notofonts/noto-cjk
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.
+
+Noto Sans CJK KR
+© 2014-2021 Adobe (http://www.adobe.com/).
+Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603
+License: OFL-1.1
+Source: https://github.com/notofonts/noto-cjk
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.
+
+Noto Color Emoji
+Copyright 2022 Google Inc.
+Version 2.057;GOOG;noto-emoji:20260911:fc4ca365e7c20e78278ae702aa20434bfe704c8f
+License: OFL-1.1
+Source: https://github.com/googlefonts/noto-emoji
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.
+

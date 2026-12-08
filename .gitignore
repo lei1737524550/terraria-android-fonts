@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+.vs/
+.vscode/
+__pycache__/
+*.tmod
+*.log
+*.bak
+.env
+*.token
+
+*token*.txt
+*.pem
+*.key
