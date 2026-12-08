@@ -2,6 +2,11 @@
 
 An Android-style font mod for Terraria PC via tModLoader, by **Cain**.
 
+![Android Fonts](media/icon.png)
+
+
+
+
 ![Android Fonts](media/banner.png)
 
 - Roboto for Latin text and numbers.
